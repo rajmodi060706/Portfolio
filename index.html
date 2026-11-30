@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | B.Tech (CE)</title>
+  <meta
+    name="description"
+    content="Personal portfolio website for a B.Tech (CE) student built with HTML, CSS, and vanilla JavaScript."
+  />
+
+  <!-- Google Fonts for clean, modern typography (falls back to system fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Decorative background gradient glows -->
+  <div class="bg-glow bg-glow--purple" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--blue" aria-hidden="true"></div>
+
+  <!-- ========== HEADER & NAVIGATION ========== -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Go to Home section">
+        <span class="brand__mark">RM</span>
+        <span class="brand__text">RAJ MODI</span>
+      </a>
+
+      <!-- Mobile menu toggle button -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <!-- Desktop & Mobile navigation links -->
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Me</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link nav-link--cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== 1. HOME SECTION ========== -->
+    <section id="home" class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="badge">
+            <span class="badge__dot" aria-hidden="true"></span>
+            <span>B.Tech (CE) Student &bull; [Open to Opportunities]</span>
+          </div>
+
+          <h1 class="hero__title">
+            Hi, I'm <span class="gradient-text">RAJ MODI</span>
+          </h1>
+
+          <p class="hero__subtitle">
+             An aspiring software engineer pursuing B.Tech in Computer Engineering, passionate about building
+            clean and user-friendly web experiences
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">Explore Projects</a>
+            <a href="#contact" class="btn btn--secondary">Get in Touch</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat-card">
+              <span class="stat-card__value">B.Tech (CE)</span>
+              <span class="stat-card__label">Current Degree</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">6+</span>
+              <span class="stat-card__label">Projects Built</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">Ahmedabad</span>
+              <span class="stat-card__label">Location</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="profile-card">
+            <div class="profile-card__ring" aria-hidden="true"></div>
+            <div class="profile-card__inner">
+              <div class="profile-avatar" aria-label="Profile placeholder">
+                <span>RM</span>
+              </div>
+              <p class="profile-card__name">RAJ MODI</p>
+              <p class="profile-card__role"> Web Developer | B.TECH (Computer Engineering)</p>
+              <div class="profile-card__tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 2. ABOUT ME SECTION ========== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Introduction</p>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            I am a B.Tech Computer Engineering student with a strong interest in technology, software development, and problem-solving. I enjoy exploring new technologies, learning programming, and creating modern, user-friendly digital experiences. I am passionate about improving my technical knowledge, developing practical projects, and turning creative ideas into real-world solutions. My goal is to continuously learn, grow as a developer, and contribute to meaningful technology-driven projects.
+          </p>
+        </div>
+
+        <div class="about__grid">
+          <article class="glass-card about__bio reveal">
+            <h3>Who I Am</h3>
+            <p>
+              Hi, I'm Raj Modi, a B.Tech Computer Engineering student passionate about technology, programming, and Web development. My interest in understanding how technology works and creating useful digital solutions inspired me to pursue Computer Engineering. I enjoy solving logical problems, exploring new technologies, and continuously learning new skills to become a skilled Software Developer.
+            </p>
+            <p>
+              I enjoy building practical projects that help me improve my programming and problem-solving skills. I have worked on projects such as a Personal Portfolio Website, Weather App, Stopwatch Web Application, Responsive Landing Page, Secure Password Manager using AES encryption, and Student Management System. Through these projects, I aim to strengthen my knowledge of web development, software development, and application design while continuously exploring new technologies. My career goal is to become a skilled Software Developer and create innovative, user-friendly applications.
+            </p>
+          </article>
+
+          <div class="about__highlights reveal">
+            <article class="glass-card highlight-item">
+              <span class="highlight-item__tag">Experience Placeholder</span>
+              <h4>Internship </h4>
+              <p>
+                I have been developing my technical skills through self-learning and hands-on project development, including projects associated with **Project Infotech and IBM**. I have worked on several projects, such as a Personal Portfolio Website, Weather App, Stopwatch Web Application, Responsive Landing Page, Secure Password Manager using AES, and Student Management System. These projects have helped me gain practical experience in web development, programming, problem-solving, and application design. I continue to improve my skills by exploring new technologies and building practical applications.
+              </p>
+            </article>
+
+            <article class="glass-card highlight-item">
+              <span class="highlight-item__tag">Achievement Placeholder</span>
+              <h4> Certification </h4>
+              <p>
+               Web Development
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. EDUCATION SECTION ========== -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Academic Background</p>
+          <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+          <p class="section-subtitle">
+            Your academic journey, featuring your B.Tech (CE) degree.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item glass-card reveal">
+            <div class="timeline-item__dot" aria-hidden="true"></div>
+            <div class="timeline-item__meta">
+              <span class="pill">Current Degree</span>
+              <span class="timeline-item__year">2023 – 2027</span>
+            </div>
+            <h3>B.Tech (CE) — Bachelor of Technology in Computer Engineering</h3>
+            <p class="timeline-item__place">silver Oak University , Ahmedabad</p>
+            <p class="timeline-item__desc">
+              CGPA: 7.54 / 10
+
+Key Subjects: Data Structures, Algorithms, Operating Systems, Database Management Systems (DBMS), Web Development, Computer Networks, and Software Engineering.
+            </p>
+          </article>
+
+          <article class="timeline-item glass-card reveal">
+            <div class="timeline-item__dot" aria-hidden="true"></div>
+            <div class="timeline-item__meta">
+              <span class="pill pill--subtle">Higher Secondary</span>
+              <span class="timeline-item__year">2021 – 2023</span>
+            </div>
+            <h3>12th Grade / Higher Secondary Education</h3>
+            <p class="timeline-item__place">B.D.SARVJANIK VIDHYALAYA, PATAN</p>
+            <p class="timeline-item__desc">
+             Stream: Science (PCM – Physics, Chemistry, Mathematics)
+Percentage: 63%
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. SKILLS SECTION ========== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Capabilities</p>
+          <h2 class="section-title">Skills &amp; <span class="gradient-text">Tools</span></h2>
+          <p class="section-subtitle">
+            Placeholder skills below — keep the ones you know and swap in your own.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__icon" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Web Development</h3>
+            <p class="skill-card__note">Beginner-friendly web technologies</p>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript (ES6+)</li>
+              <li>Responsive Design</li>    
+              
+            </ul>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__icon" aria-hidden="true">{ }</div>
+            <h3>Programming Languages</h3>
+            <p class="skill-card__note">[Replace with languages from your B.Tech (CE) coursework]</p>
+            <ul class="tag-list">
+              <li>[C / C++]</li>
+              <li>[Python]</li>
+              <li>[Java]</li>
+              <li>[SQL Basics]</li>
+            </ul>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__icon" aria-hidden="true">#</div>
+            <h3>Tools &amp; Soft Skills</h3>
+            <p class="skill-card__note">[Tools you use for coding and teamwork]</p>
+            <ul class="tag-list">
+              <li>[VS Code]</li>
+              <li>[Git &amp; GitHub]</li>
+              <li>[Problem Solving]</li>
+              <li>[Team Collaboration]</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. PROJECTS SECTION ========== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Selected Work</p>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Sample project cards — replace these with your own college or personal builds.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="glass-card project-card reveal">
+            <div class="project-card__banner project-card__banner--one">
+              <span>01</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Secure Password Manager</h3>
+              <p>
+                Developed a secure application to store passwords using encryption.
+              </p>
+              <ul class="tag-list tag-list--compact">
+                <li>Python</li>
+                <li>Flask</li>
+                <li>SQLite</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>AES Encryption</li>
+                 
+              </ul>
+              <div class="project-card__links">
+                <button type="button" class="text-link js-placeholder-link" data-label="Live Demo 1">
+                  Live Demo &rarr;
+                </button>
+                <button type="button" class="text-link js-placeholder-link" data-label="Source Code 1">
+                  Source Code &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal">
+            <div class="project-card__banner project-card__banner--two">
+              <span>02</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                A responsive personal website built from scratch using HTML, CSS,
+                and vanilla JavaScript to showcase my B.Tech (CE) profile and projects.
+              </p>
+              <ul class="tag-list tag-list--compact">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-card__links">
+                <button type="button" class="text-link js-placeholder-link" data-label="Live Demo 2">
+                  Live Demo &rarr;
+                </button>
+                <button type="button" class="text-link js-placeholder-link" data-label="Source Code 2">
+                  Source Code &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal">
+            <div class="project-card__banner project-card__banner--three">
+              <span>03</span>
+            </div>
+            <div class="project-card__body">
+             
+<h3>Responsive Landing Page</h3>
+<p>
+  Designed and developed a modern, responsive landing page
+  that works smoothly on desktop, tablet, and mobile devices.
+  Focused on clean design, user-friendly navigation, and
+  attractive layouts.
+</p>
+<ul class="tag-list tag-list--compact">
+  <li>HTML</li>
+  <li>CSS</li>
+  <li>JavaScript</li>
+</ul>
+<div class="project-card__links">
+  <button type="button" class="text-link js-placeholder-link" data-label="Live Demo">
+    Live Demo &rarr;
+  </button>
+  <button type="button" class="text-link js-placeholder-link" data-label="Source Code">
+    Source Code &rarr;
+  </button>
+</div>
+
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Helpful notice when a placeholder project button is clicked -->
+        <p class="project-toast" id="projectToast" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ========== 6. CONTACT SECTION ========== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Let's Connect</p>
+          <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            I'm always open to internship opportunities, collaborations, and connecting with other developers.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info reveal">
+            <h3>Reach Out Directly</h3>
+            <p>
+              I'm always excited to learn new technologies, improve my development skills, and connect with people for internship opportunities, coding discussions, and collaborative projects. Feel free to reach out!
+            </p>
+
+            <ul class="contact-details">
+              <li>
+                <span class="contact-details__label">Email</span>
+                <a href="mailto:rajmodi060706@gmail.com">rajmodi060706@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-details__label">Location</span>
+                <span>Ahmedabad, Gujarat, India</span>
+              </li>
+              <li>
+                <span class="contact-details__label">Profiles</span>
+                <div class="social-links">
+                  <button type="button" class="pill-btn js-placeholder-link" data-label="GitHub profile">
+                    GitHub
+                  </button>
+                  <button type="button" class="pill-btn js-placeholder-link" data-label="LinkedIn profile">
+                    LinkedIn
+                  </button>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="glass-card contact-form reveal" id="contactForm" novalidate>
+            <h3>Send a Message </h3>
+            <p class="form-note">
+              Note: This form checks your input in the browser only. It does not send
+              real emails yet because no backend server is connected.
+            </p>
+
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input
+                type="text"
+                id="senderName"
+                name="name"
+                placeholder="e.g., Priya Sharma"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input
+                type="email"
+                id="senderEmail"
+                name="email"
+                placeholder="e.g., priya@example.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea
+                id="senderMessage"
+                name="message"
+                rows="4"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              Preview Form Submission
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p>&copy; <span id="currentYear">2026</span> Raj Modi &bull; B.Tech (CE) Portfolio</p>
+      <a href="#home" class="footer-top-link">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
